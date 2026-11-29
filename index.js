@@ -91,3 +91,15 @@ let weekday = "Friday"
 if(dayOfMonth === 13 && weekday === 'Friday'){
     console.log('😱')
 }
+// Exercise 6
+let hands = ["rock", "paper", "scissor"]
+
+// Create a function that returns a random item from the array
+
+function getRandomItem(){
+    let randomNumber = Math.floor(Math.random() * hands.length);
+    let randomItem = hands[randomNumber];
+    return randomItem;
+}
+
+console.log(getRandomItem());
