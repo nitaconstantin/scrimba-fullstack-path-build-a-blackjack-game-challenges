@@ -103,3 +103,22 @@ function getRandomItem(){
 }
 
 console.log(getRandomItem());
+
+// Exercise 7
+let fighters = ["🐉", "🐥", "🐊","💩", "🦍", "🐢", "🐩", "🦭", "🦀", "🐝", "🤖", "🐘", "🐸", "🕷","🐆", "🦕", "🦁"]
+
+let stageEl = document.getElementById("stage")
+let fightButton = document.getElementById("fightButton")
+
+fightButton.addEventListener("click", function() {
+    // Challenge:
+    // When the user clicks on the "Pick Fighters" button, pick two random 
+    let fighter1number = Math.floor(Math.random() * fighters.length);
+    console.log(fighter1number);
+    let fighter1 = fighters[fighter1number];
+    let fighter2number = Math.floor(Math.random() * fighters.length);
+    console.log(fighter2number);
+    let fighter2 = fighters[fighter2number];
+    // emoji fighters and display them as i.e. "🦀 vs 🐢" in the "stage" <div>.
+    stageEl.textContent = fighter1 + ' vs ' + fighter2;
+})
