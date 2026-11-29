@@ -81,3 +81,13 @@ console.log(largeCountries2);
 largeCountries2.push('Pakistan');
 console.log(largeCountries2);
 
+// Exercise 5
+let dayOfMonth = 13 //31
+let weekday = "Friday"
+
+// If it is Friday the 13th, log out this spooky face: 😱
+// Use the logical "AND operator" -> &&
+
+if(dayOfMonth === 13 && weekday === 'Friday'){
+    console.log('😱')
+}
