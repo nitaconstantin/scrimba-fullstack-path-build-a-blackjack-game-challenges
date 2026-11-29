@@ -63,3 +63,21 @@ for(let i = 0; i < largeCountries.length; i++){
     console.log('- ' + largeCountries[i]);
 }
 
+// Exercise 4
+let largeCountries2 = ["Tuvalu","India","USA","Indonesia","Monaco"]
+
+// You need to help me fixup the largeCountries array so that 
+// China and Pakistan are added back into their respective places
+
+// Use push() & pop() and their counterparts unshift() & shift()
+// Google how to use unshift() and shift()
+
+largeCountries2.pop();
+console.log(largeCountries2);
+largeCountries2.shift();
+console.log(largeCountries2);
+largeCountries2.unshift('China');
+console.log(largeCountries2);
+largeCountries2.push('Pakistan');
+console.log(largeCountries2);
+
