@@ -122,3 +122,26 @@ fightButton.addEventListener("click", function() {
     // emoji fighters and display them as i.e. "🦀 vs 🐢" in the "stage" <div>.
     stageEl.textContent = fighter1 + ' vs ' + fighter2;
 })
+
+// Exercise 8
+let fruit = ["🍎", "🍊", "🍎", "🍎", "🍊"]
+let appleShelf = document.getElementById("apple-shelf")
+let orangeShelf = document.getElementById("orange-shelf")
+
+// Create a function that puts the apples onto the appleShelf
+// and the oranges onto the orangeShelf. Use a for loop,
+// a conditional statement, and the textContent property.
+function sortFruits(){
+    
+    for(let i = 0; i < fruit.length; i++){
+        // let randomItem = Math.floor(Math.random() * fruit.length);
+        if(fruit[i] === '🍎' ){
+            appleShelf.textContent += fruit[i] + ' ';
+            
+        }else if(fruit[i] === '🍊'){
+            orangeShelf.textContent += fruit[i] + ' ';
+        }
+    }
+}
+
+sortFruits();
